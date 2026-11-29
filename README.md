@@ -1,119 +1,99 @@
 <div align="center">
-  <img src="./assets/ironman-header.svg" alt="Faisal Ahmad - J.A.R.V.I.S. Mark LXXXV Command HUD" width="100%" />
+  <img src="./assets/spidey-header.svg" alt="Faisal Ahmad - Spider-Man Brand New Day Banner" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
   <a href="https://linkedin.com/in/faisal-ahmad" target="_blank">
-    <img src="https://img.shields.io/badge/STARK%20COMMS-LINKEDIN-e62429?style=for-the-badge&logo=linkedin&logoColor=f5c542" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-FAISAL%20AHMAD-dc2626?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
   </a>
   <a href="mailto:faisalahmad4179@gmail.com">
-    <img src="https://img.shields.io/badge/DIRECT%20UPLINK-FAISALAHMAD4179%40GMAIL.COM-0d1117?style=for-the-badge&logo=gmail&logoColor=f5c542" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-FAISALAHMAD4179%40GMAIL.COM-1d4ed8?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=faisalai541&label=J.A.R.V.I.S.%20SCANS&color=00b4d8&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=faisalai541&label=DAILY%20BUGLE%20VIEWS&color=0f172a&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/arc-divider.svg" alt="Stark Armor Divider" width="100%" />
+  <img src="./assets/spidey-web-divider.svg" alt="Spider Web Divider" width="100%" />
+</div>
+
+## 🕸️ The Storyline
+
+<div align="center">
+  <img src="./assets/spidey-storyline.svg" alt="From Homecoming to Brand New Day Storyline" width="100%" />
+</div>
+
+<br />
+
+- 🕷️ **Homecoming** — Started from the basics with **HTML, CSS, JavaScript, Python & C/C++**
+- 🌍 **Far From Home** — Found my design voice building clean interfaces in **React, Tailwind CSS, Sass, Bootstrap & Figma**
+- ⚡ **No Way Home** — Put the craft to the test shipping real-world apps like [`GetYourFood`](https://github.com/FaisalAI541/GetYourFood), [`weatherApp`](https://github.com/FaisalAI541/weatherApp), and [`TextFine-React`](https://github.com/FaisalAI541/TextFine-React)
+- 🌅 **Brand New Day** — Back to basics, built from scratch: currently working on **MyPortfolio Website** and [`Go-Auth`](https://github.com/FaisalAI541/Go-Auth), learning deeper **React.js & Go**, and open to **Open Source Projects**
+- 🎙️ **Off the Mask** — *"I think I am a Motivational Speaker"* • Reach me at [`faisalahmad4179@gmail.com`](mailto:faisalahmad4179@gmail.com)
+
+<div align="center">
+  <img src="./assets/spidey-web-divider.svg" alt="Spider Web Divider" width="100%" />
+</div>
+
+## 🧰 The Classic Suit // Languages & Tools
+
+<div align="center">
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0b0f19?style=flat-square&logo=javascript&logoColor=facc15)
+![Go](https://img.shields.io/badge/Go-0b0f19?style=flat-square&logo=go&logoColor=38bdf8)
+![React](https://img.shields.io/badge/React-0b0f19?style=flat-square&logo=react&logoColor=38bdf8)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b0f19?style=flat-square&logo=tailwindcss&logoColor=38bdf8)
+![HTML5](https://img.shields.io/badge/HTML5-0b0f19?style=flat-square&logo=html5&logoColor=ef4444)
+![CSS3](https://img.shields.io/badge/CSS3-0b0f19?style=flat-square&logo=css3&logoColor=3b82f6)
+![Sass](https://img.shields.io/badge/Sass-0b0f19?style=flat-square&logo=sass&logoColor=f472b6)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0b0f19?style=flat-square&logo=bootstrap&logoColor=a855f7)
+![Python](https://img.shields.io/badge/Python-0b0f19?style=flat-square&logo=python&logoColor=facc15)
+![C](https://img.shields.io/badge/C-0b0f19?style=flat-square&logo=c&logoColor=60a5fa)
+![C++](https://img.shields.io/badge/C%2B%2B-0b0f19?style=flat-square&logo=cplusplus&logoColor=ef4444)
+![MySQL](https://img.shields.io/badge/MySQL-0b0f19?style=flat-square&logo=mysql&logoColor=60a5fa)
+![Figma](https://img.shields.io/badge/Figma-0b0f19?style=flat-square&logo=figma&logoColor=f87171)
+![Photoshop](https://img.shields.io/badge/Photoshop-0b0f19?style=flat-square&logo=adobephotoshop&logoColor=38bdf8)
+![Git](https://img.shields.io/badge/Git-0b0f19?style=flat-square&logo=git&logoColor=ef4444)
+
 </div>
 
 <div align="center">
-  <img src="./assets/jarvis-diagnostics.svg" alt="J.A.R.V.I.S. Operator Schematic and Suit Diagnostics" width="100%" />
+  <img src="./assets/spidey-web-divider.svg" alt="Spider Web Divider" width="100%" />
 </div>
 
-<div align="center">
-  <img src="./assets/arc-divider.svg" alt="Stark Armor Divider" width="100%" />
-</div>
+## 🏙️ Neighborhood Patrol // Featured Projects
+
+| Issue | Project | Stack | Story |
+| :--- | :--- | :--- | :--- |
+| `#01` | **[Go-Auth](https://github.com/FaisalAI541/Go-Auth)** | `Go` | Authentication service built cleanly from the ground up |
+| `#02` | **[GetYourFood](https://github.com/FaisalAI541/GetYourFood)** | `JavaScript` | Interactive food ordering web application |
+| `#03` | **[Namaste-Dishes](https://github.com/FaisalAI541/Namaste-Dishes)** | `Web` | Curated culinary showcase & dish discovery UI |
+| `#04` | **[weatherApp](https://github.com/FaisalAI541/weatherApp)** | `JavaScript` | Real-time local weather forecast web app |
+| `#05` | **[TextFine-React](https://github.com/FaisalAI541/TextFine-React)** | `React` | Text correction and formatting utility in React |
+| `#06` | **[NotesWebsite](https://github.com/FaisalAI541/NotesWebsite)** | `HTML` · `Bootstrap` · `JS` | Clean browser-based notes saving web app |
 
 <div align="center">
-  <img src="./assets/stark-armory.svg" alt="Stark Armory Technology Blueprints" width="100%" />
+  <img src="./assets/spidey-web-divider.svg" alt="Spider Web Divider" width="100%" />
+</div>
+
+## 📊 Daily Bugle // GitHub Stats
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=FaisalAI541&show_icons=true&bg_color=0b0f19&title_color=f8fafc&text_color=cbd5e1&icon_color=ef4444&border_color=2563eb&hide_border=false" alt="FaisalAI541 GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaisalAI541&layout=compact&bg_color=0b0f19&title_color=f8fafc&text_color=cbd5e1&border_color=dc2626&hide_border=false" alt="FaisalAI541 Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=f5c542" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Go-0d1117?style=flat-square&logo=go&logoColor=00e5ff" alt="Go" />
-  <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00e5ff" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=00e5ff" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=e62429" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=00e5ff" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Sass-0d1117?style=flat-square&logo=sass&logoColor=e62429" alt="Sass" />
-  <img src="https://img.shields.io/badge/Bootstrap-0d1117?style=flat-square&logo=bootstrap&logoColor=f5c542" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=f5c542" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=e62429" alt="C++" />
-  <img src="https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=f5c542" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Figma-0d1117?style=flat-square&logo=figma&logoColor=f5c542" alt="Figma" />
-  <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=e62429" alt="Git" />
-</div>
-
-<div align="center">
-  <img src="./assets/arc-divider.svg" alt="Stark Armor Divider" width="100%" />
-</div>
-
-## 🦾 Hall of Armor // Clickable Suit Bays
-
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/FaisalAI541/Go-Auth">
-        <img src="./assets/bay-go-auth.svg" alt="Bay 01 - Go-Auth" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/FaisalAI541/GetYourFood">
-        <img src="./assets/bay-getyourfood.svg" alt="Bay 02 - GetYourFood" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/FaisalAI541/Namaste-Dishes">
-        <img src="./assets/bay-namaste-dishes.svg" alt="Bay 03 - Namaste-Dishes" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/FaisalAI541/weatherApp">
-        <img src="./assets/bay-weatherapp.svg" alt="Bay 04 - weatherApp" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/FaisalAI541/TextFine-React">
-        <img src="./assets/bay-textfine-react.svg" alt="Bay 05 - TextFine-React" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/FaisalAI541/NotesWebsite">
-        <img src="./assets/bay-noteswebsite.svg" alt="Bay 06 - NotesWebsite" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <img src="./assets/arc-divider.svg" alt="Stark Armor Divider" width="100%" />
-</div>
-
-## 📡 Arc Reactor Telemetry // GitHub Analytics
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=FaisalAI541&show_icons=true&bg_color=090d18&title_color=f5c542&text_color=e6edf3&icon_color=00e5ff&border_color=e62429&hide_border=false" alt="FaisalAI541 GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaisalAI541&layout=compact&bg_color=090d18&title_color=f5c542&text_color=e6edf3&border_color=00e5ff&hide_border=false" alt="FaisalAI541 Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=FaisalAI541&background=0b0f19&border=2563eb&stroke=dc2626&ring=ef4444&fire=dc2626&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=93c5fd&sideLabels=93c5fd&dates=94a3b8" alt="FaisalAI541 Streak Stats" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=FaisalAI541&background=090d18&border=e62429&stroke=f5c542&ring=00e5ff&fire=e62429&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=f5c542&sideLabels=f5c542&dates=8b9bb4" alt="FaisalAI541 Streak Stats" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="./assets/jarvis-footer.svg" alt="J.A.R.V.I.S. Closing Telemetry" width="100%" />
+  <img src="./assets/spidey-footer.svg" alt="Spider-Man Classic Closing Quote" width="100%" />
 </div>
