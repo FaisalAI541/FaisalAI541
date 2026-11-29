@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="J.A.R.V.I.S. Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="50%" stop-color="#160d14"/>
+      <stop offset="100%" stop-color="#0b0f19"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e62429"/>
+      <stop offset="50%" stop-color="#f5c542"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="100" rx="12" fill="url(#footBg)" stroke="#2c1721" stroke-width="1.5"/>
+  <line x1="30" y1="2" x2="870" y2="2" stroke="url(#footLine)" stroke-width="2"/>
+  <circle cx="44" cy="34" r="4" fill="#00e5ff">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="58" y="38" fill="#f5c542" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">
+    J.A.R.V.I.S. // ALL SYSTEMS NOMINAL — @FAISALAI541
+  </text>
+  <text x="450" y="68" text-anchor="middle" fill="#cfd8e3" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-style="italic" letter-spacing="0.5">
+    "Sometimes you gotta run before you can walk." — Tony Stark
+  </text>
+</svg>
