@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Faisal Ahmad - Spider-Verse Developer Avatar">
+  <defs>
+    <radialGradient id="svBg" cx="50%" cy="48%" r="62%">
+      <stop offset="0%" stop-color="#131930"/>
+      <stop offset="58%" stop-color="#080A12"/>
+      <stop offset="100%" stop-color="#040509"/>
+    </radialGradient>
+    <linearGradient id="svMask" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#E62429"/>
+      <stop offset="55%" stop-color="#a3151a"/>
+      <stop offset="100%" stop-color="#450a0d"/>
+    </linearGradient>
+    <clipPath id="svHead">
+      <path d="M 256 96 C 188 96, 150 146, 150 216 C 150 284, 194 364, 256 370 C 318 364, 362 284, 362 216 C 362 146, 324 96, 256 96 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#svBg)"/>
+  <!-- Dual Red/Blue Spider-Verse Rings -->
+  <path d="M 98 256 A 158 158 0 0 1 414 256" fill="none" stroke="#E62429" stroke-width="2.2" opacity="0.65"/>
+  <path d="M 414 256 A 158 158 0 0 1 98 256" fill="none" stroke="#1677FF" stroke-width="2.2" opacity="0.65"/>
+
+  <!-- Shoulders -->
+  <path d="M 118 446 L 166 362 L 346 362 L 394 446 Z" fill="#0d1736" stroke="#1677FF" stroke-width="2"/>
+  <path d="M 206 362 L 306 362 L 326 446 L 186 446 Z" fill="#991b1b" stroke="#080A12" stroke-width="2"/>
+
+  <!-- Chromatic Offset Silhouette Behind Head -->
+  <path d="M 251 96 C 183 96, 145 146, 145 216 C 145 284, 189 364, 251 370" fill="none" stroke="#E62429" stroke-width="3" opacity="0.7"/>
+  <path d="M 261 96 C 329 96, 367 146, 367 216 C 367 284, 323 364, 261 370" fill="none" stroke="#1677FF" stroke-width="3" opacity="0.7"/>
+
+  <!-- Head -->
+  <path d="M 256 96 C 188 96, 150 146, 150 216 C 150 284, 194 364, 256 370 C 318 364, 362 284, 362 216 C 362 146, 324 96, 256 96 Z"
+        fill="url(#svMask)" stroke="#080A12" stroke-width="3.5"/>
+
+  <!-- Subtle Webbing -->
+  <g clip-path="url(#svHead)" stroke="#080A12" stroke-width="1.9" fill="none" opacity="0.68">
+    <line x1="256" y1="232" x2="256" y2="92"/>
+    <line x1="256" y1="232" x2="188" y2="96"/>
+    <line x1="256" y1="232" x2="324" y2="96"/>
+    <line x1="256" y1="232" x2="144" y2="150"/>
+    <line x1="256" y1="232" x2="368" y2="150"/>
+    <line x1="256" y1="232" x2="140" y2="220"/>
+    <line x1="256" y1="232" x2="372" y2="220"/>
+    <line x1="256" y1="232" x2="154" y2="296"/>
+    <line x1="256" y1="232" x2="358" y2="296"/>
+    <line x1="256" y1="232" x2="198" y2="370"/>
+    <line x1="256" y1="232" x2="314" y2="370"/>
+    <circle cx="256" cy="232" r="36"/>
+    <circle cx="256" cy="232" r="72"/>
+    <circle cx="256" cy="232" r="108"/>
+  </g>
+
+  <!-- Crisp White Lenses -->
+  <path d="M 168 188 C 194 188, 224 206, 240 232 C 216 244, 184 240, 168 214 Z"
+        fill="#FFFFFF" stroke="#080A12" stroke-width="6.5" stroke-linejoin="round"/>
+  <path d="M 344 188 C 318 188, 288 206, 272 232 C 296 244, 328 240, 344 214 Z"
+        fill="#FFFFFF" stroke="#080A12" stroke-width="6.5" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Spider-Man NYC Night Footer">
+  <defs>
+    <linearGradient id="fSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080A12"/>
+      <stop offset="50%" stop-color="#0f1322"/>
+      <stop offset="100%" stop-color="#080A12"/>
+    </linearGradient>
+    <linearGradient id="fAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E62429"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1677FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="112" rx="12" fill="url(#fSky)" stroke="#1e293b" stroke-width="1.4"/>
+  <rect x="28" y="1" width="844" height="2.2" rx="1" fill="url(#fAccent)"/>
+  <path d="M 0 112 L 0 96 L 60 96 L 60 82 L 105 82 L 105 98 L 190 98 L 190 86 L 240 86 L 240 100 L 660 100 L 660 84 L 710 84 L 710 96 L 790 96 L 790 78 L 838 78 L 838 96 L 900 96 L 900 112 Z"
+        fill="#05060b" opacity="0.85"/>
+  <text x="450" y="42" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800" letter-spacing="1.6">
+    WITH GREAT CODE COMES GREAT RESPONSIBILITY.
+  </text>
+  <text x="450" y="68" text-anchor="middle" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.4">
+    FAISAL AHMAD (@FAISALAI541)  •  NEW YORK NIGHT EDITION
+  </text>
+</svg>
