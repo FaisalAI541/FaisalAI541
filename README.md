@@ -1,110 +1,108 @@
 <div align="center">
-  <img src="./assets/spiderman-hero.svg" alt="Faisal Ahmad - Spider-Man New York City Developer Hero Banner" width="100%" />
+  <img src="./assets/hero.svg" alt="Faisal Ahmad - Software Developer Portfolio Banner" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
   <a href="https://github.com/FaisalAI541">
-    <img src="https://img.shields.io/badge/GITHUB-FAISALAI541-080A12?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Profile" />
+    <img src="https://img.shields.io/badge/GitHub-FaisalAI541-09090B?style=for-the-badge&logo=github&logoColor=F4F4F5" alt="GitHub" />
   </a>
   <a href="https://linkedin.com/in/faisal-ahmad" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-FAISAL%20AHMAD-1677FF?style=for-the-badge" alt="LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-Faisal%20Ahmad-11131C?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:faisalahmad4179@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-FAISALAHMAD4179%40GMAIL.COM-E62429?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email Faisal Ahmad" />
+    <img src="https://img.shields.io/badge/Email-faisalahmad4179%40gmail.com-11131C?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=faisalai541&label=PROFILE%20VIEWS&color=080A12&style=for-the-badge" alt="GitHub Profile Views Counter" />
+  <img src="https://komarev.com/ghpvc/?username=faisalai541&label=VIEWS&color=09090B&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/spiderman-divider.svg" alt="Spider-Man Red and Blue Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
-## 🕷️ About Me
-
-> **"With great code comes great responsibility."**
+## About Me
 
 I'm **Faisal Ahmad**, a **Computer Science Engineering graduate** and software developer focused on **backend engineering** and **full-stack web development**.
 
-- **Core Focus:** Designing reliable, maintainable backend architectures using **Java**, **Spring Boot**, **system design principles**, relational & NoSQL **databases**, and **cloud technologies**.
-- **Engineering Mindset:** Passionate about building scalable, real-world software products with clean APIs, sound data modeling, and thoughtful frontend experiences.
-- **Continuous Growth:** Always sharpening my craft by shipping practical projects and exploring modern distributed and cloud-native patterns.
+- **Core Focus:** Building reliable, maintainable systems with **Java**, **Spring Boot**, **system design principles**, relational & NoSQL **databases**, and **cloud technologies**.
+- **Engineering Approach:** Passionate about clean RESTful architecture, thoughtful data modeling, and scalable real-world software products.
+- **Continuous Growth:** Constantly learning and refining fundamentals by shipping practical, hands-on projects.
 
 <div align="center">
-  <img src="./assets/spiderman-divider.svg" alt="Spider-Man Red and Blue Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>💻 Programming Languages</strong>
+      <strong>Programming Languages</strong>
       <br /><br />
-      <img src="https://img.shields.io/badge/Java-080A12?style=for-the-badge&logo=openjdk&logoColor=E62429" alt="Java" />
-      <img src="https://img.shields.io/badge/JavaScript-080A12?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/C-080A12?style=for-the-badge&logo=c&logoColor=1677FF" alt="C" />
-      <img src="https://img.shields.io/badge/C%2B%2B-080A12?style=for-the-badge&logo=cplusplus&logoColor=1677FF" alt="C++" />
-      <img src="https://img.shields.io/badge/SQL-080A12?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="SQL" />
+      <img src="https://img.shields.io/badge/Java-09090B?style=for-the-badge&logo=openjdk&logoColor=F4F4F5" alt="Java" />
+      <img src="https://img.shields.io/badge/JavaScript-09090B?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/C-09090B?style=for-the-badge&logo=c&logoColor=38BDF8" alt="C" />
+      <img src="https://img.shields.io/badge/C%2B%2B-09090B?style=for-the-badge&logo=cplusplus&logoColor=6366F1" alt="C++" />
+      <img src="https://img.shields.io/badge/SQL-09090B?style=for-the-badge&logo=postgresql&logoColor=F4F4F5" alt="SQL" />
     </td>
     <td width="50%" valign="top">
-      <strong>⚙️ Backend Engineering</strong>
+      <strong>Backend Engineering</strong>
       <br /><br />
-      <img src="https://img.shields.io/badge/Spring_Boot-080A12?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/Node.js-080A12?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-080A12?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express.js" />
-      <img src="https://img.shields.io/badge/REST_APIs-080A12?style=for-the-badge&logo=fastapi&logoColor=1677FF" alt="REST APIs" />
-      <img src="https://img.shields.io/badge/Hibernate_%2F_JPA-080A12?style=for-the-badge&logo=hibernate&logoColor=CBD5E1" alt="Hibernate / JPA" />
+      <img src="https://img.shields.io/badge/Spring_Boot-09090B?style=for-the-badge&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Node.js-09090B?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-09090B?style=for-the-badge&logo=express&logoColor=F4F4F5" alt="Express.js" />
+      <img src="https://img.shields.io/badge/REST_APIs-09090B?style=for-the-badge&logo=fastapi&logoColor=38BDF8" alt="REST APIs" />
+      <img src="https://img.shields.io/badge/Hibernate_%2F_JPA-09090B?style=for-the-badge&logo=hibernate&logoColor=CBD5E1" alt="Hibernate / JPA" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>🎨 Frontend Development</strong>
+      <strong>Frontend Development</strong>
       <br /><br />
-      <img src="https://img.shields.io/badge/React-080A12?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-080A12?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Redux_Toolkit-080A12?style=for-the-badge&logo=redux&logoColor=764ABC" alt="Redux Toolkit" />
-      <img src="https://img.shields.io/badge/HTML5-080A12?style=for-the-badge&logo=html5&logoColor=E62429" alt="HTML" />
-      <img src="https://img.shields.io/badge/CSS3-080A12?style=for-the-badge&logo=css&logoColor=1677FF" alt="CSS" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-080A12?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/React-09090B?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-09090B?style=for-the-badge&logo=nextdotjs&logoColor=F4F4F5" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Redux_Toolkit-09090B?style=for-the-badge&logo=redux&logoColor=6366F1" alt="Redux Toolkit" />
+      <img src="https://img.shields.io/badge/HTML5-09090B?style=for-the-badge&logo=html5&logoColor=F4F4F5" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS3-09090B?style=for-the-badge&logo=css&logoColor=38BDF8" alt="CSS" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-09090B?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
     </td>
     <td width="50%" valign="top">
-      <strong>🗄️ Databases</strong>
+      <strong>Databases</strong>
       <br /><br />
-      <img src="https://img.shields.io/badge/PostgreSQL-080A12?style=for-the-badge&logo=postgresql&logoColor=1677FF" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-080A12?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL" />
-      <img src="https://img.shields.io/badge/MongoDB-080A12?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Firebase-080A12?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+      <img src="https://img.shields.io/badge/PostgreSQL-09090B?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-09090B?style=for-the-badge&logo=mysql&logoColor=F4F4F5" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-09090B?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Firebase-09090B?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Firebase" />
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <strong>☁️ Cloud &amp; DevOps</strong>
+      <strong>Cloud &amp; DevOps</strong>
       <br /><br />
-      <img src="https://img.shields.io/badge/AWS-080A12?style=for-the-badge" alt="AWS" />
-      <img src="https://img.shields.io/badge/Docker-080A12?style=for-the-badge&logo=docker&logoColor=1677FF" alt="Docker" />
-      <img src="https://img.shields.io/badge/Google_Cloud-080A12?style=for-the-badge&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
-      <img src="https://img.shields.io/badge/Git-080A12?style=for-the-badge&logo=git&logoColor=E62429" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-080A12?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+      <img src="https://img.shields.io/badge/AWS-09090B?style=for-the-badge" alt="AWS" />
+      <img src="https://img.shields.io/badge/Docker-09090B?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker" />
+      <img src="https://img.shields.io/badge/Google_Cloud-09090B?style=for-the-badge&logo=googlecloud&logoColor=6366F1" alt="Google Cloud" />
+      <img src="https://img.shields.io/badge/Git-09090B?style=for-the-badge&logo=git&logoColor=F4F4F5" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=F4F4F5" alt="GitHub" />
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <img src="./assets/spiderman-divider.svg" alt="Spider-Man Red and Blue Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
-## 🕸️ Featured Projects
+## Selected Projects
 
-> *Verified directly from my public GitHub repositories (`FaisalAI541`). Projects not yet published publicly are clearly marked with placeholders.*
+> *Details below are verified directly against my public repositories on `FaisalAI541`. Projects not yet published publicly are marked with placeholders.*
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/proj-inventory.svg" alt="Smart Inventory Management System Banner" width="100%" />
+      <img src="./assets/card-inventory.svg" alt="Smart Inventory Management System" width="100%" />
       <br /><br />
       <strong>Description:</strong> <code>[Placeholder: Add project summary once repository is published]</code>
       <br />
@@ -113,7 +111,7 @@ I'm **Faisal Ahmad**, a **Computer Science Engineering graduate** and software d
       <strong>Links:</strong> <code>[Placeholder: Repository URL not found on FaisalAI541]</code>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/proj-saas.svg" alt="Multi-Tenant Asset Management SaaS Banner" width="100%" />
+      <img src="./assets/card-saas.svg" alt="Multi-Tenant Asset Management SaaS" width="100%" />
       <br /><br />
       <strong>Description:</strong> <code>[Placeholder: Add project summary once repository is published]</code>
       <br />
@@ -125,7 +123,7 @@ I'm **Faisal Ahmad**, a **Computer Science Engineering graduate** and software d
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/FaisalAI541/GetYourFood">
-        <img src="./assets/proj-getyourfood.svg" alt="GetYourFood Project Banner" width="100%" />
+        <img src="./assets/card-getyourfood.svg" alt="GetYourFood" width="100%" />
       </a>
       <br /><br />
       <strong>Description:</strong> Interactive React food-ordering web application bundled with Parcel and deployed on Vercel.
@@ -136,7 +134,7 @@ I'm **Faisal Ahmad**, a **Computer Science Engineering graduate** and software d
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/FaisalAI541/weatherApp">
-        <img src="./assets/proj-weatherapp.svg" alt="WeatherApp Project Banner" width="100%" />
+        <img src="./assets/card-weatherapp.svg" alt="WeatherApp" width="100%" />
       </a>
       <br /><br />
       <strong>Description:</strong> Weather forecast web application (<code>weather-forecast</code>) built with React and Vite.
@@ -148,7 +146,7 @@ I'm **Faisal Ahmad**, a **Computer Science Engineering graduate** and software d
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/proj-messenger.svg" alt="Messenger Clone Banner" width="100%" />
+      <img src="./assets/card-messenger.svg" alt="Messenger Clone" width="100%" />
       <br /><br />
       <strong>Description:</strong> <code>[Placeholder: Add project summary once repository is published]</code>
       <br />
@@ -158,7 +156,7 @@ I'm **Faisal Ahmad**, a **Computer Science Engineering graduate** and software d
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/FaisalAI541/Go-Auth">
-        <img src="./assets/proj-go-auth.svg" alt="Go-Auth Microservice Banner" width="100%" />
+        <img src="./assets/card-go-auth.svg" alt="Go-Auth Microservice" width="100%" />
       </a>
       <br /><br />
       <strong>Description:</strong> Production-grade, high-concurrency authentication and authorization microservice using clean hexagonal/modular architecture.
@@ -171,58 +169,58 @@ I'm **Faisal Ahmad**, a **Computer Science Engineering graduate** and software d
 </table>
 
 <div align="center">
-  <img src="./assets/spiderman-divider.svg" alt="Spider-Man Red and Blue Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
-## 📊 Spider-Man Mission Control // GitHub Statistics
+## GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=FaisalAI541&show_icons=true&bg_color=080A12&title_color=FFFFFF&text_color=CBD5E1&icon_color=E62429&border_color=1677FF&hide_border=false" alt="FaisalAI541 GitHub Contribution Statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaisalAI541&layout=compact&bg_color=080A12&title_color=FFFFFF&text_color=CBD5E1&border_color=E62429&hide_border=false" alt="FaisalAI541 Most Used Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=FaisalAI541&show_icons=true&bg_color=09090B&title_color=F4F4F5&text_color=A1A1AA&icon_color=38BDF8&border_color=27272A&hide_border=false" alt="FaisalAI541 GitHub Statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaisalAI541&layout=compact&bg_color=09090B&title_color=F4F4F5&text_color=A1A1AA&border_color=27272A&hide_border=false" alt="FaisalAI541 Most Used Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=FaisalAI541&background=080A12&border=1677FF&stroke=E62429&ring=E62429&fire=1677FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=1677FF&sideLabels=E62429&dates=94A3B8" alt="FaisalAI541 GitHub Streak and Total Contributions" />
+  <img src="https://streak-stats.demolab.com?user=FaisalAI541&background=09090B&border=27272A&stroke=27272A&ring=6366F1&fire=38BDF8&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=38BDF8&sideLabels=A1A1AA&dates=71717A" alt="FaisalAI541 GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FaisalAI541&theme=github_dark" alt="FaisalAI541 GitHub Profile Details and Contribution Activity" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=FaisalAI541&theme=github_dark" alt="FaisalAI541 Contribution Activity Summary" />
 </div>
 
 <div align="center">
-  <img src="./assets/spiderman-divider.svg" alt="Spider-Man Red and Blue Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
-## 🕸️ MY WEB OF CONTRIBUTIONS
+## Contribution Graph
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/E62429/FaisalAI541" alt="FaisalAI541 GitHub Contribution Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/6366F1/FaisalAI541" alt="FaisalAI541 GitHub Contribution Graph" width="100%" />
 </div>
 
 <div align="center">
-  <img src="./assets/spiderman-divider.svg" alt="Spider-Man Red and Blue Divider" width="100%" />
+  <img src="./assets/divider.svg" alt="Section Divider" width="100%" />
 </div>
 
-## 📡 Connect With Me
+## Connect With Me
 
 <div align="center">
   <a href="https://github.com/FaisalAI541">
-    <img src="https://img.shields.io/badge/GitHub-FaisalAI541-080A12?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-FaisalAI541-09090B?style=for-the-badge&logo=github&logoColor=F4F4F5" alt="GitHub" />
   </a>
   <a href="https://linkedin.com/in/faisal-ahmad" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Faisal%20Ahmad-1677FF?style=for-the-badge" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Faisal%20Ahmad-11131C?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:faisalahmad4179@gmail.com">
-    <img src="https://img.shields.io/badge/Email-faisalahmad4179%40gmail.com-E62429?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-faisalahmad4179%40gmail.com-11131C?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/spiderman-footer.svg" alt="With Great Code Comes Great Responsibility" width="100%" />
+  <img src="./assets/footer.svg" alt="Faisal Ahmad Portfolio Footer" width="100%" />
 </div>

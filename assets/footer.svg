@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 92" width="900" height="92" role="img" aria-label="Faisal Ahmad Portfolio Footer">
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="50%" stop-color="#0E111B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="ftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="92" rx="12" fill="url(#ftBg)" stroke="#27272A" stroke-width="1.3"/>
+  <rect x="380" y="1" width="140" height="2" rx="1" fill="url(#ftLine)"/>
+  <text x="450" y="40" text-anchor="middle" fill="#F4F4F5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600">
+    Crafted with clarity. Engineered for scale.
+  </text>
+  <text x="450" y="65" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.4">
+    FAISAL AHMAD  •  @FAISALAI541  •  INDIA
+  </text>
+</svg>
